@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.0.5](https://github.com/ainoya/pokke-chrome-extension/compare/v0.0.4...v0.0.5) - 2026-12-19
+
+- Update dependency pnpm to v12 [SECURITY] by @renovate[bot] in https://github.com/ainoya/pokke-chrome-extension/pull/33
+- fix: migrate onlyBuiltDependencies to allowBuilds for pnpm 12 by @ainoya in https://github.com/ainoya/pokke-chrome-extension/pull/34
+- Bump vite from 7.3.7 to 7.3.8 in the npm_and_yarn group across 1 directory by @dependabot[bot] in https://github.com/ainoya/pokke-chrome-extension/pull/38
+
 ## [v0.0.4](https://github.com/ainoya/pokke-chrome-extension/compare/v0.0.3...v0.0.4) - 2026-11-01
 
 - chore(deps): fix security vulnerabilities (2026-10-28) by @ainoya in https://github.com/ainoya/pokke-chrome-extension/pull/30
